@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Épices Aladdin - بهارات مغنية الأصلية</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&family=Cairo:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+tailwind.config = {
+theme: { extend: {
+colors: { 
+  'brand-yellow': '#F9DB79', 
+  'brand-dark': '#2F2E2E', 
+  'brand-light': '#FDF1EC',
+  'spice-gold': '#D4AF37',
+  'spice-copper': '#B87333',
+  'spice-warm': '#C45C3E',
+  'spice-orange': '#D4845A',
+  'spice-brown': '#8B4513',
+  'ramadan-green': '#1B5E20',
+  'ramadan-dark': '#0D3B1A',
+  'night-deep': '#0a0e14',
+  'night-mid': '#141821'
+},
+fontFamily: { 'bricolage': ['Bricolage Grotesque','sans-serif'], 'cairo': ['Cairo','sans-serif'] }
+}}
+}
+</script>
+
+<style>
+::-webkit-scrollbar { width: 6px }
+::-webkit-scrollbar-track { background: #0a0e14 }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #D4AF37, #B87333); border-radius: 10px }
+::-webkit-scrollbar-thumb:hover { background: #C45C3E }
+
+body { font-family: 'Cairo', sans-serif; background: #0a0e14; }
+
+/* Night Sky Background */
+.night-gradient {
+  background: linear-gradient(180deg, #0a0e14 0%, #141821 30%, #1a1510 60%, #0d0a08 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Stars Animation */
+.stars-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  background: radial-gradient(circle, #fff 0%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+  animation: twinkle var(--duration) ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.3); }
+}
+
+/* Floating Animation */
+.animate-float { animation: float 6s ease-in-out infinite }
+.animate-float-delayed { animation: float 6s ease-in-out 2s infinite }
+.animate-float-slow { animation: floatSlow 10s ease-in-out infinite }
+
+@keyframes float { 
+  0%, 100% { transform: translateY(0) rotate(0deg); } 
+  50% { transform: translateY(-20px) rotate(3deg); } 
+}
+
+@keyframes floatSlow { 
+  0%, 100% { transform: translateY(0); } 
+  50% { transform: translateY(-30px); } 
+}
+
+/* Lantern Swing */
+.lantern-swing {
+  animation: swing 5s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+@keyframes swing {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(8deg); }
+}
+
+/* Moon Float */
+.moon-glow {
+  animation: moonGlow 8s ease-in-out infinite;
+}
+
+@keyframes moonGlow {
+  0%, 100% { 
+    transform: translateY(0) scale(1);
+    filter: drop-shadow(0 0 30px rgba(212, 175, 55, 0.4));
+  }
+  50% { 
+    transform: translateY(-20px) scale(1.05);
+    filter: drop-shadow(0 0 50px rgba(212, 175, 55, 0.7));
+  }
+}
+
+/* Image Glow Effect */
+.image-glow {
+  animation: imageGlow 4s ease-in-out infinite;
+}
+
+@keyframes imageGlow {
+  0%, 100% { filter: drop-shadow(0 0 30px rgba(212, 175, 55, 0.3)); }
+  50% { filter: drop-shadow(0 0 60px rgba(212, 175, 55, 0.6)); }
+}
+
+/* Product Card */
+.product-card {
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  position: relative;
+}
+
+.product-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(135deg, transparent 30%, rgba(212, 175, 55, 0.3) 50%, transparent 70%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.product-card:hover::before {
+  opacity: 1;
+}
+
+.product-card:hover {
+  transform: translateY(-15px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(212, 175, 55, 0.25);
+}
+
+/* Spice Card */
+.spice-card {
+  background: linear-gradient(145deg, rgba(30, 25, 20, 0.9), rgba(20, 15, 10, 0.95));
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 20px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+}
+
+.spice-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(212, 175, 55, 0.15) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.spice-card:hover::after {
+  opacity: 1;
+}
+
+.spice-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(212, 175, 55, 0.5);
+  box-shadow: 0 20px 40px rgba(212, 175, 55, 0.2);
+}
+
+/* Ornament Line */
+.ornament-line {
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+  border-radius: 2px;
+}
+
+/* Islamic Pattern Overlay */
+.islamic-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M40 0L40 80M0 40L80 40M0 0L80 80M80 0L0 80' stroke='%23D4AF37' stroke-opacity='0.05' stroke-width='1'/%3E%3Ccircle cx='40' cy='40' r='20' stroke='%23D4AF37' stroke-opacity='0.03' fill='none' stroke-width='1'/%3E%3C/svg%3E");
+}
+
+/* 8-Pointed Star */
+.islamic-star-8 {
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+/* Shimmer Banner */
+.shimmer-banner {
+  background: linear-gradient(90deg, #8B4513 0%, #D4AF37 25%, #C45C3E 50%, #D4AF37 75%, #8B4513 100%);
+  background-size: 200% 100%;
+  animation: shimmer 5s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Button Styles */
+.btn-primary {
+  background: linear-gradient(135deg, #D4AF37 0%, #B87333 50%, #C45C3E 100%);
+  background-size: 200% 200%;
+  animation: gradientShift 3s ease infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  transition: left 0.6s;
+}
+
+.btn-primary:hover::before {
+  left: 100%;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Modal Styles */
+.modal-overlay { 
+  animation: fadeIn 0.3s ease-out; 
+}
+
+.modal-content { 
+  animation: slideUp 0.4s ease-out; 
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { 
+  from { opacity: 0; transform: translateY(40px) scale(0.95); } 
+  to { opacity: 1; transform: translateY(0) scale(1); } 
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.stagger-1 { transition-delay: 0.1s; }
+.stagger-2 { transition-delay: 0.2s; }
+.stagger-3 { transition-delay: 0.3s; }
+.stagger-4 { transition-delay: 0.4s; }
+.stagger-5 { transition-delay: 0.5s; }
+.stagger-6 { transition-delay: 0.6s; }
+.stagger-7 { transition-delay: 0.7s; }
+.stagger-8 { transition-delay: 0.8s; }
+.stagger-9 { transition-delay: 0.9s; }
+.stagger-10 { transition-delay: 0.1s; }
+.stagger-11 { transition-delay: 0.15s; }
+.stagger-12 { transition-delay: 0.2s; }
+.stagger-13 { transition-delay: 0.25s; }
+.stagger-14 { transition-delay: 0.3s; }
+.stagger-15 { transition-delay: 0.35s; }
+.stagger-16 { transition-delay: 0.4s; }
+.stagger-17 { transition-delay: 0.45s; }
+.stagger-18 { transition-delay: 0.5s; }
+.stagger-19 { transition-delay: 0.55s; }
+.stagger-20 { transition-delay: 0.6s; }
+
+/* Counter Animation */
+.counter {
+  display: inline-block;
+}
+
+/* Glow Text */
+.glow-text {
+  text-shadow: 0 0 40px rgba(212, 175, 55, 0.5), 0 0 80px rgba(212, 175, 55, 0.3);
+}
+
+/* Image Hover */
+.img-hover {
+  transition: all 0.5s ease;
+}
+
+.img-hover:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hide-mobile { display: none !important; }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+
+<body class="text-white overflow-x-hidden">
+
+<!-- شريط رمضان الترحيبي -->
+<div class="shimmer-banner">
+  <div class="py-3 text-center text-white font-bold tracking-wider text-sm md:text-base">
+    <span class="hide-mobile">🌙</span> رمضان كريم - بهارات مغنية الأصلية - جودة ومصداقية <span class="hide-mobile">✨</span>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-5xl">
+<div class="bg-[#0a0e14]/90 backdrop-blur-xl rounded-full py-3 px-6 md:px-8 shadow-[0_8px_30px_rgba(212,175,55,0.2)] border border-spice-gold/30">
+
+<div class="flex items-center justify-between">
+<a href="#" class="flex items-center gap-3">
+<div class="w-11 h-11 bg-gradient-to-br from-spice-gold via-spice-copper to-spice-warm rounded-full flex items-center justify-center shadow-lg shadow-spice-gold/40">
+<i data-lucide="flame" class="w-5 h-5 text-white"></i>
+</div>
+<span class="font-bricolage font-bold text-lg hidden sm:block bg-gradient-to-r from-spice-gold via-yellow-400 to-spice-copper bg-clip-text text-transparent">Épices Aladdin</span>
+</a>
+
+<div class="hidden md:flex items-center gap-1 bg-gradient-to-r from-spice-gold/10 to-spice-copper/10 rounded-full p-1.5">
+<a href="#home" class="px-5 py-2 text-sm font-semibold bg-gradient-to-r from-spice-gold to-spice-copper text-white rounded-full shadow-md">الرئيسية</a>
+<a href="#spices" class="px-5 py-2 text-sm font-medium text-gray-300 hover:text-spice-gold transition-colors">التوابل</a>
+<a href="#products" class="px-5 py-2 text-sm font-medium text-gray-300 hover:text-spice-gold transition-colors">الباقات</a>
+<a href="#contact" class="px-5 py-2 text-sm font-medium text-gray-300 hover:text-spice-gold transition-colors">تواصل</a>
+</div>
+
+<a href="#products" class="group relative btn-primary text-white px-6 py-2.5 rounded-full text-sm font-bold overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-spice-gold/50">
+<span class="relative z-10">اطلب الآن</span>
+</a>
+</div>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="min-h-screen night-gradient relative pt-36 pb-24">
+<div class="stars-container" id="starsContainer"></div>
+
+<!-- Floating Decorations -->
+<div class="absolute top-32 left-10 text-spice-gold/20 text-6xl animate-float-slow hidden lg:block">✦</div>
+<div class="absolute bottom-40 right-20 text-spice-copper/15 text-5xl animate-float hidden lg:block">❋</div>
+<div class="absolute top-1/2 left-8 text-spice-gold/10 text-4xl animate-float-delayed hidden lg:block">✧</div>
+
+<div class="max-w-7xl mx-auto px-6 md:px-8 relative z-10">
+<div class="grid lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-3 bg-spice-gold/15 backdrop-blur-sm px-5 py-2.5 rounded-full border border-spice-gold/40 reveal">
+<span class="text-spice-gold text-xl">🌙</span>
+<span class="text-spice-gold font-bold">بهارات مغنية الأصلية</span>
+</div>
+
+<h1 class="font-bricolage font-bold text-5xl md:text-6xl lg:text-7xl leading-[0.92] tracking-tight reveal stagger-1">
+اكتشف <span class="bg-gradient-to-r from-spice-gold via-yellow-300 to-spice-copper bg-clip-text text-transparent glow-text">سحر</span>
+<br>التوابل العربية
+</h1>
+
+<div class="ornament-line w-32 reveal stagger-2"></div>
+
+<p class="text-lg md:text-xl text-gray-300 max-w-xl leading-relaxed reveal stagger-2">
+رحلة عبر النكهات مع توابلنا الفاخرة المصنّعة بعناية. بهارات مغنية الأصلية - الجودة والمصداقية خلال شهر الخير.
+</p>
+
+<div class="flex flex-wrap gap-4 reveal stagger-3">
+<a href="#products" class="inline-flex items-center gap-3 btn-primary text-white px-8 py-4 rounded-full font-bold hover:shadow-xl hover:shadow-spice-gold/50 transition-all transform hover:scale-105">
+عرض الباقات الرمضانية
+<i data-lucide="arrow-left" class="w-5 h-5"></i>
+</a>
+<a href="#spices" class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-8 py-4 rounded-full font-semibold text-white hover:bg-white/20 transition-all border border-white/20">
+استكشف التوابل
+</a>
+</div>
+
+<div class="flex flex-wrap gap-6 pt-4 reveal stagger-4">
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<div class="w-10 h-10 bg-spice-gold/20 rounded-full flex items-center justify-center">
+<i data-lucide="truck" class="w-5 h-5 text-spice-gold"></i>
+</div>
+<span>توصيل سريع</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<div class="w-10 h-10 bg-spice-gold/20 rounded-full flex items-center justify-center">
+<i data-lucide="shield-check" class="w-5 h-5 text-spice-gold"></i>
+</div>
+<span>جودة مضمونة</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<div class="w-10 h-10 bg-spice-gold/20 rounded-full flex items-center justify-center">
+<i data-lucide="clock" class="w-5 h-5 text-spice-gold"></i>
+</div>
+<span>دعم متواصل</span>
+</div>
+</div>
+</div>
+
+<!-- صورة الهيرو -->
+<div class="lg:col-span-5 relative">
+<div class="relative h-[480px] md:h-[560px]">
+<div class="lantern-swing image-glow absolute inset-0">
+<div class="relative h-full w-full rounded-[48px] overflow-hidden border-2 border-spice-gold/40 shadow-[0_0_80px_rgba(212,175,55,0.4)]">
+<img src="https://i.postimg.cc/13mJWXt6/1770157176984.png" alt="توابل رمضان" class="w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-t from-night-deep/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-0 right-0 text-center">
+<div class="inline-flex items-center gap-2 bg-spice-gold/20 backdrop-blur-sm px-4 py-2 rounded-full border border-spice-gold/30">
+<span class="text-spice-gold font-bold">بهارات رمضان</span>
+</div>
+</div>
+</div>
+</div>
+
+<!-- صورة الهلال -->
+<div class="absolute -top-6 -right-6 w-28 h-28 moon-glow">
+<img src="https://i.postimg.cc/mrmm0Hkc/4b101ea701a07decc1eefd0177550a97.jpg " alt="هلال رمضان" class="w-full h-full object-contain rounded-full">
+</div>
+
+<!-- صورة صغيرة -->
+<div class="absolute -bottom-4 -left-4 w-20 h-20 animate-float rounded-2xl overflow-hidden shadow-2xl border-2 border-spice-copper/50">
+<img src="https://i.postimg.cc/tTjbfFVc/1771712685863.png" alt="توابل" class="w-full h-full object-cover">
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Spices Section - 20 Types -->
+<section id="spices" class="py-24 md:py-32 bg-gradient-to-b from-[#0d0a08] via-[#141821] to-[#0d0a08] islamic-pattern relative">
+<div class="max-w-7xl mx-auto px-6 md:px-8 relative">
+
+<div class="text-center max-w-2xl mx-auto mb-16">
+<div class="inline-flex items-center gap-3 bg-gradient-to-r from-spice-gold/15 to-spice-copper/15 px-5 py-2.5 rounded-full mb-6 border border-spice-gold/30 reveal">
+<span class="text-xl">🌿</span>
+<span class="font-bold text-spice-gold">توابلنا المميزة</span>
+</div>
+<h2 class="font-bricolage font-bold text-4xl md:text-5xl lg:text-6xl tracking-tight mb-6 reveal stagger-1">
+<span class="bg-gradient-to-r from-spice-gold to-spice-copper bg-clip-text text-transparent">عشرون</span> نوعاً من البهارات
+</h2>
+<p class="text-gray-400 text-lg reveal stagger-2">أجود التوابل الطبيعية المصنعة بعناية فائقة</p>
+</div>
+
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 md:gap-6" id="spiceGrid">
+<!-- Rendered by JS -->
+</div>
+</div>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="py-24 md:py-32 bg-gradient-to-b from-[#0d0a08] to-[#141821] relative">
+<div class="max-w-7xl mx-auto px-6 md:px-8 relative">
+
+<div class="text-center max-w-2xl mx-auto mb-16">
+<div class="inline-flex items-center gap-3 bg-gradient-to-r from-spice-gold/15 to-spice-copper/15 px-5 py-2.5 rounded-full mb-6 border border-spice-gold/30 reveal">
+<span class="text-xl">📦</span>
+<span class="font-bold text-spice-gold">باقات رمضان الخاصة</span>
+</div>
+<h2 class="font-bricolage font-bold text-4xl md:text-5xl lg:text-6xl tracking-tight mb-6 reveal stagger-1">
+اختر <span class="bg-gradient-to-r from-spice-gold to-spice-copper bg-clip-text text-transparent">باقة</span> التوابل
+</h2>
+<p class="text-gray-400 text-lg reveal stagger-2">اختر الباقة المثالية لمغامراتك الطهوية في رمضان الكريم</p>
+</div>
+
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto" id="priceGrid">
+<!-- Rendered by JS -->
+</div>
+</div>
+</section>
+
+<!-- Features Section -->
+<section class="py-20 bg-gradient-to-r from-spice-gold/5 via-spice-copper/5 to-spice-gold/5 islamic-pattern">
+<div class="max-w-7xl mx-auto px-6 md:px-8">
+<div class="grid md:grid-cols-3 gap-8">
+<div class="flex items-start gap-5 bg-[#141821]/90 p-7 rounded-3xl border-r-4 border-spice-gold shadow-lg hover:shadow-xl transition-shadow reveal">
+<div class="w-16 h-16 bg-gradient-to-br from-spice-gold to-spice-copper rounded-2xl flex items-center justify-center shadow-lg flex-shrink-0">
+<i data-lucide="truck" class="w-7 h-7 text-white"></i>
+</div>
+<div>
+<h3 class="font-bold text-lg mb-2 text-spice-gold">توصيل سريع</h3>
+<p class="text-gray-400 text-sm leading-relaxed">توصيل خلال 24-48 ساعة طوال شهر رمضان المبارك</p>
+</div>
+</div>
+<div class="flex items-start gap-5 bg-[#141821]/90 p-7 rounded-3xl border-r-4 border-spice-copper shadow-lg hover:shadow-xl transition-shadow reveal stagger-1">
+<div class="w-16 h-16 bg-gradient-to-br from-spice-copper to-spice-warm rounded-2xl flex items-center justify-center shadow-lg flex-shrink-0">
+<i data-lucide="shield-check" class="w-7 h-7 text-white"></i>
+</div>
+<div>
+<h3 class="font-bold text-lg mb-2 text-spice-copper">جودة مضمونة</h3>
+<p class="text-gray-400 text-sm leading-relaxed">توابل طبيعية 100% بدون إضافات أو مواد حافظة</p>
+</div>
+</div>
+<div class="flex items-start gap-5 bg-[#141821]/90 p-7 rounded-3xl border-r-4 border-spice-warm shadow-lg hover:shadow-xl transition-shadow reveal stagger-2">
+<div class="w-16 h-16 bg-gradient-to-br from-spice-warm to-spice-orange rounded-2xl flex items-center justify-center shadow-lg flex-shrink-0">
+<i data-lucide="message-circle" class="w-7 h-7 text-white"></i>
+</div>
+<div>
+<h3 class="font-bold text-lg mb-2 text-spice-warm">دعم واتساب</h3>
+<p class="text-gray-400 text-sm leading-relaxed">اطلب بسهولة عبر واتساب في أي وقت - نرد سريعاً</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-20 night-gradient relative">
+<div class="stars-container" id="starsStats"></div>
+<div class="max-w-4xl mx-auto px-6 relative z-10">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="text-center p-6 bg-[#141821]/60 rounded-3xl border border-spice-gold/20 reveal">
+<div class="text-4xl font-bold text-spice-gold mb-2">
+<span class="counter" data-target="20">0</span>+
+</div>
+<div class="text-gray-400 text-sm">نوع بهار</div>
+</div>
+<div class="text-center p-6 bg-[#141821]/60 rounded-3xl border border-spice-copper/20 reveal stagger-1">
+<div class="text-4xl font-bold text-spice-copper mb-2">
+<span class="counter" data-target="5000">0</span>+
+</div>
+<div class="text-gray-400 text-sm">عميل سعيد</div>
+</div>
+<div class="text-center p-6 bg-[#141821]/60 rounded-3xl border border-spice-warm/20 reveal stagger-2">
+<div class="text-4xl font-bold text-spice-warm mb-2">
+<span class="counter" data-target="58">0</span>
+</div>
+<div class="text-gray-400 text-sm">ولاية</div>
+</div>
+<div class="text-center p-6 bg-[#141821]/60 rounded-3xl border border-spice-gold/20 reveal stagger-3">
+<div class="text-4xl font-bold text-spice-gold mb-2">100<span class="text-2xl">%</span>
+</div>
+<div class="text-gray-400 text-sm">طبيعي</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-24 md:py-32 night-gradient relative">
+<div class="stars-container" id="starsContact"></div>
+<div class="max-w-7xl mx-auto px-6 md:px-8 relative z-10">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<div class="inline-flex items-center gap-3 bg-spice-gold/15 px-5 py-2.5 rounded-full mb-6 border border-spice-gold/40 reveal">
+<span class="text-xl">📞</span>
+<span class="text-spice-gold font-bold">تواصل معنا</span>
+</div>
+<h2 class="font-bricolage font-bold text-4xl md:text-5xl tracking-tight mb-6 reveal stagger-1">
+نسعد <span class="bg-gradient-to-r from-spice-gold to-spice-copper bg-clip-text text-transparent">بتواصلكم</span>
+</h2>
+<p class="text-gray-400 text-lg reveal stagger-2">لديك استفسار؟ تواصل معنا خلال ساعات العمل!</p>
+</div>
+
+<div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+<div class="bg-[#141821]/80 backdrop-blur-sm rounded-3xl p-8 text-center shadow-xl hover:-translate-y-2 transition-transform border border-spice-gold/20 hover:border-spice-gold/40 reveal stagger-1">
+<div class="w-16 h-16 bg-[#25D366] rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-green-500/30">
+<i data-lucide="message-circle" class="w-8 h-8 text-white"></i>
+</div>
+<h3 class="font-bold text-xl mb-2 text-white">واتساب</h3>
+<p class="text-gray-400 text-sm mb-5">راسلنا مباشرة لدعم سريع</p>
+<a href="https://wa.me/213696029974" target="_blank" class="inline-block bg-[#25D366] text-white px-6 py-2.5 rounded-full font-bold text-sm hover:bg-[#128C7E] transition-colors shadow-lg shadow-green-500/30">
+راسلنا الآن
+</a>
+</div>
+
+<div class="bg-[#141821]/80 backdrop-blur-sm rounded-3xl p-8 text-center shadow-xl hover:-translate-y-2 transition-transform border border-spice-copper/20 hover:border-spice-copper/40 reveal stagger-2">
+<div class="w-16 h-16 bg-gradient-to-br from-spice-gold to-spice-copper rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-spice-gold/30">
+<i data-lucide="phone" class="w-8 h-8 text-white"></i>
+</div>
+<h3 class="font-bold text-xl mb-2 text-white">هاتف</h3>
+<p class="text-gray-400 text-sm mb-5">اتصل بنا خلال ساعات العمل</p>
+<a href="tel:+213696029974" class="inline-block text-spice-gold font-bold text-lg hover:text-yellow-400 transition-colors">
++213 696029974
+</a>
+</div>
+
+<div class="bg-[#141821]/80 backdrop-blur-sm rounded-3xl p-8 text-center shadow-xl hover:-translate-y-2 transition-transform border border-spice-warm/20 hover:border-spice-warm/40 reveal stagger-3">
+<div class="w-16 h-16 bg-gradient-to-br from-spice-warm to-spice-orange rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-spice-warm/30">
+<i data-lucide="map-pin" class="w-8 h-8 text-white"></i>
+</div>
+<h3 class="font-bold text-xl mb-2 text-white">الموقع</h3>
+<p class="text-gray-400 text-sm mb-5">زر متجرنا</p>
+<span class="inline-block font-bold text-spice-warm">تلمسان - مغنية</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gradient-to-b from-[#0a0608] to-black text-white py-16 border-t-2 border-spice-gold/20">
+<div class="max-w-7xl mx-auto px-6 md:px-8">
+<div class="grid md:grid-cols-4 gap-8 mb-12">
+<div class="md:col-span-2">
+<div class="flex items-center gap-3 mb-5">
+<div class="w-11 h-11 bg-gradient-to-br from-spice-gold to-spice-copper rounded-full flex items-center justify-center shadow-lg shadow-spice-gold/30">
+<i data-lucide="flame" class="w-5 h-5 text-white"></i>
+</div>
+<span class="font-bricolage font-bold text-xl bg-gradient-to-r from-spice-gold to-spice-copper bg-clip-text text-transparent">Épices Aladdin</span>
+</div>
+<p class="text-gray-400 leading-relaxed">
+بهارات مغنية الأصلية - الجودة والمصداقية. نحضر النكهات الأصيلة للمطابخ الجزائرية منذ 2020.
+<br><br>رمضان كريم - نسعد بخدمتكم
+</p>
+</div>
+
+<div>
+<h4 class="font-bold mb-5 text-spice-gold">روابط سريعة</h4>
+<ul class="space-y-3">
+<li><a href="#home" class="text-gray-400 hover:text-spice-gold transition-colors">الرئيسية</a></li>
+<li><a href="#spices" class="text-gray-400 hover:text-spice-gold transition-colors">التوابل</a></li>
+<li><a href="#products" class="text-gray-400 hover:text-spice-gold transition-colors">الباقات</a></li>
+<li><a href="#contact" class="text-gray-400 hover:text-spice-gold transition-colors">تواصل</a></li>
+</ul>
+</div>
+
+<div>
+<h4 class="font-bold mb-5 text-spice-gold">تواصل</h4>
+<ul class="space-y-3 text-gray-400">
+<li class="flex items-center gap-3">
+<i data-lucide="phone" class="w-4 h-4 text-spice-gold"></i> 
++213 696029974
+</li>
+<li class="flex items-center gap-3">
+<i data-lucide="map-pin" class="w-4 h-4 text-spice-gold"></i>
+تلمسان - مغنية
+</li>
+</ul>
+</div>
+</div>
+
+<div class="border-t border-spice-gold/20 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+<p class="text-gray-400 text-sm">
+© 2025 Épices Aladdin. جميع الحقوق محفوظة.
+</p>
+<div class="flex items-center gap-4">
+<a href="https://wa.me/213696029974" target="_blank" class="w-11 h-11 bg-[#25D366] rounded-full flex items-center justify-center hover:shadow-lg hover:shadow-green-500/40 transition-all">
+<i data-lucide="message-circle" class="w-5 h-5 text-white"></i>
+</a>
+</div>
+</div>
+
+<div class="mt-8 text-center text-gray-500 text-sm border-t border-spice-gold/10 pt-8">
+<p>شكراً لزيارتكم Épices Aladdin - رمضان كريم</p>
+</div>
+</div>
+</footer>
+
+<!-- Order Modal -->
+<div id="orderModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-overlay">
+<div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeModal()"></div>
+<div class="relative bg-gradient-to-b from-[#1a1510] to-[#0d0a08] rounded-[32px] w-full max-w-lg shadow-2xl modal-content max-h-[90vh] overflow-y-auto border border-spice-gold/30">
+<div class="p-6 md:p-8 border-b border-spice-gold/20 bg-gradient-to-r from-spice-gold/10 to-spice-copper/10">
+<button onclick="closeModal()" class="absolute top-4 left-4 w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+<i data-lucide="x" class="w-5 h-5 text-white"></i>
+</button>
+<div class="text-center">
+<div id="modalIcon" class="w-16 h-16 bg-gradient-to-br from-spice-gold to-spice-copper rounded-2xl flex items-center justify-center mx-auto mb-4 text-3xl shadow-lg">✨</div>
+<h3 id="modalTitle" class="font-bricolage font-bold text-2xl mb-1 bg-gradient-to-r from-spice-gold to-spice-copper bg-clip-text text-transparent">Special Package</h3>
+<p id="modalTitleAr" class="text-spice-copper text-sm font-semibold">الباقة المميزة</p>
+</div>
+</div>
+
+<form id="orderForm" onsubmit="submitOrder(event)">
+<div class="p-6 md:p-8">
+<div class="bg-gradient-to-r from-spice-gold/10 to-spice-copper/10 rounded-2xl p-5 mb-6 border border-spice-gold/20">
+<div class="flex items-center justify-between mb-4">
+<span class="text-gray-400">السعر للوحدة</span>
+<span id="modalPrice" class="font-bold text-spice-gold">2300 دج</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-gray-400">الكمية</span>
+<div class="flex items-center gap-3">
+<button type="button" onclick="updateQuantity(-1)" class="w-9 h-9 bg-spice-gold/20 rounded-full flex items-center justify-center hover:bg-spice-gold/30 transition-colors">
+<i data-lucide="minus" class="w-4 h-4 text-spice-gold"></i>
+</button>
+<span id="quantity" class="font-bold text-lg w-8 text-center">1</span>
+<button type="button" onclick="updateQuantity(1)" class="w-9 h-9 bg-spice-gold/20 rounded-full flex items-center justify-center hover:bg-spice-gold/30 transition-colors">
+<i data-lucide="plus" class="w-4 h-4 text-spice-gold"></i>
+</button>
+</div>
+</div>
+<div class="border-t border-spice-gold/20 mt-4 pt-4 flex items-center justify-between">
+<span class="font-bold">المجموع</span>
+<span id="totalPrice" class="font-bricolage font-bold text-xl bg-gradient-to-r from-spice-gold to-spice-copper bg-clip-text text-transparent">2300 دج</span>
+</div>
+</div>
+
+<h4 class="font-bold mb-4 flex items-center gap-2 text-white">
+<i data-lucide="user" class="w-5 h-5 text-spice-gold"></i>
+معلوماتك
+</h4>
+
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-medium mb-2 text-gray-300">الاسم الكامل *</label>
+<input type="text" id="name" required placeholder="أدخل اسمك الكامل" class="w-full px-4 py-3 rounded-xl bg-[#0d0a08] border border-spice-gold/30 focus:border-spice-gold focus:ring-2 focus:ring-spice-gold/20 outline-none transition-all text-white placeholder-gray-500">
+</div>
+<div>
+<label class="block text-sm font-medium mb-2 text-gray-300">رقم الهاتف *</label>
+<input type="tel" id="phone" required placeholder="05XX XXX XXX" class="w-full px-4 py-3 rounded-xl bg-[#0d0a08] border border-spice-gold/30 focus:border-spice-gold focus:ring-2 focus:ring-spice-gold/20 outline-none transition-all text-white placeholder-gray-500">
+</div>
+<div>
+<label class="block text-sm font-medium mb-2 text-gray-300">الولاية *</label>
+<select id="state" required class="w-full px-4 py-3 rounded-xl bg-[#0d0a08] border border-spice-gold/30 focus:border-spice-gold focus:ring-2 focus:ring-spice-gold/20 outline-none transition-all text-white">
+<option value="">اختر الولاية</option>
+<option value="تلمسان">تلمسان</option>
+<option value="وهران">وهران</option>
+<option value="الجزائر">الجزائر</option>
+<option value="قسنطينة">قسنطينة</option>
+<option value="عنابة">عنابة</option>
+<option value="سطيف">سطيف</option>
+<option value="بجاية">بجاية</option>
+<option value="البليدة">البليدة</option>
+<option value="بومرداس">بومرداس</option>
+<option value="تيزي وزو">تيزي وزو</option>
+<option value="أخرى">ولاية أخرى</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium mb-2 text-gray-300">العنوان *</label>
+<input type="text" id="street" required placeholder="الشارع - الحي" class="w-full px-4 py-3 rounded-xl bg-[#0d0a08] border border-spice-gold/30 focus:border-spice-gold focus:ring-2 focus:ring-spice-gold/20 outline-none transition-all text-white placeholder-gray-500">
+</div>
+<div>
+<label class="block text-sm font-medium mb-2 text-gray-300">ملاحظات (اختياري)</label>
+<textarea id="notes" rows="2" placeholder="أي ملاحظات إضافية..." class="w-full px-4 py-3 rounded-xl bg-[#0d0a08] border border-spice-gold/30 focus:border-spice-gold focus:ring-2 focus:ring-spice-gold/20 outline-none transition-all resize-none text-white placeholder-gray-500"></textarea>
+</div>
+</div>
+
+<button type="submit" class="w-full mt-6 btn-primary text-white py-4 rounded-full font-bold transition-all flex items-center justify-center gap-2">
+<i data-lucide="message-circle" class="w-5 h-5"></i>
+إرسال الطلب عبر واتساب
+</button>
+</div>
+</form>
+</div>
+</div>
+
+<!-- JavaScript -->
+<script>
+// Data - 20 Spices
+const spices = [
+  { name: 'كمون', color: '#D4AF37', icon: '🌱' },
+  { name: 'قسبر', color: '#556B2F', icon: '🌿' },
+  { name: 'كروية', color: '#8B7355', icon: '🫘' },
+  { name: 'زنجبيل', color: '#DAA520', icon: '🫚' },
+  { name: 'فلفل أحمر', color: '#C45C3E', icon: '🌶️' },
+  { name: 'فلفل أسود', color: '#2F2F2F', icon: '⚫' },
+  { name: 'رأس الحانوت', color: '#B87333', icon: '✨' },
+  { name: 'حريرة', color: '#CD853F', icon: '🥣' },
+  { name: 'زعفران', color: '#FFD700', icon: '🌸' },
+  { name: 'قرفة', color: '#A0522D', icon: '🎋' },
+  { name: 'كركم', color: '#FF8C00', icon: '🟡' },
+  { name: 'بهار دجاج', color: '#D4845A', icon: '🍗' },
+  { name: 'بهار لحم', color: '#8B0000', icon: '🥩' },
+  { name: 'بهار سمك', color: '#4682B4', icon: '🐟' },
+  { name: 'بهار طاجين', color: '#D2691E', icon: '🍲' },
+  { name: 'بهار زيتون', color: '#6B8E23', icon: '🫒' },
+  { name: 'بهار جبن', color: '#FFD93D', icon: '🧀' },
+  { name: 'بهار بطاطس مقلية', color: '#DEB887', icon: '🍟' },
+  { name: 'بهار شاورما', color: '#CD5C5C', icon: '🌯' }
+];
+
+// Price Plans with Images
+const pricePlans = [
+  {
+    name: 'الباقة الأساسية',
+    nameEn: 'Basic Pack',
+    price: 1900,
+    icon: '🌿',
+    image: 'https://i.postimg.cc/tTjbfFVc/1771712685863.png',
+    features: ['كمون - فلفل أسود - قسبر', 'زنجبيل - كركم - قرفة', 'وزن مميز لكل نوع', 'تغليف محكم'],
+    featured: false
+  },
+  {
+    name: 'الباقة الخاصة',
+    nameEn: 'Special Pack',
+    price: 2300,
+    icon: '🧂',
+    image: 'https://i.postimg.cc/JzYt9YrC/1771711984863.png',
+    features: ['كل أنواع الباقة الأساسية', 'رأس الحانوت الفاخر', 'زعفران (5غ)', 'بهارات خاصة'],
+    featured: false
+  },
+  {
+    name: 'الباقة المميزة',
+    nameEn: 'Premium Pack',
+    price: 3800,
+    icon: '✨',
+    image: 'https://i.postimg.cc/85PKj58r/1771712926820.png',
+    features: ['جميع أنواع التوابل الـ 19', 'زعفران فاخر (10غ)', 'توصيل مجاني', 'وصفات هدية'],
+    featured: true
+  }
+];
+
+const WHATSAPP_NUMBER = "213696029974";
+let selectedProduct = { name: '', nameAr: '', price: 0, icon: '' };
+let quantity = 1;
+
+// Initialize after DOM ready
+document.addEventListener('DOMContentLoaded', function() {
+  renderSpices();
+  renderPrices();
+  createStars('starsContainer', 70);
+  createStars('starsStats', 30);
+  createStars('starsContact', 50);
+  setupScrollReveal();
+  setupCounters();
+  lucide.createIcons({ attrs: { "stroke-width": 1.5 } });
+});
+
+// Render Spices
+function renderSpices() {
+  const grid = document.getElementById('spiceGrid');
+  if (!grid) return;
+  
+  grid.innerHTML = spices.map((spice, index) => `
+    <div class="spice-card p-4 md:p-6 text-center reveal stagger-${(index % 10) + 1}">
+      <div class="w-12 h-12 md:w-14 md:h-14 mx-auto mb-3 rounded-full flex items-center justify-center text-2xl md:text-3xl" style="background: linear-gradient(135deg, ${spice.color}33, ${spice.color}11); border: 2px solid ${spice.color}44;">
+        ${spice.icon}
+      </div>
+      <h3 class="text-sm md:text-base font-bold text-white">${spice.name}</h3>
+    </div>
+  `).join('');
+}
+
+// Render Prices with Images
+function renderPrices() {
+  const grid = document.getElementById('priceGrid');
+  if (!grid) return;
+  
+  grid.innerHTML = pricePlans.map((plan, index) => `
+    <div class="product-card relative ${plan.featured ? 'bg-gradient-to-br from-[#2a2018] to-[#1a1510] ring-2 ring-spice-gold' : 'bg-[#141821]'} rounded-[32px] overflow-hidden shadow-xl border ${plan.featured ? 'border-spice-gold/50' : 'border-spice-gold/20'} reveal stagger-${index + 1}">
+      ${plan.featured ? '<div class="absolute -top-1 left-1/2 -translate-x-1/2 bg-gradient-to-r from-spice-gold to-spice-copper text-white px-5 py-1.5 rounded-full text-xs font-bold shadow-lg z-10">الأكثر طلباً</div>' : ''}
+      
+      <!-- Product Image -->
+      <div class="relative h-48 overflow-hidden">
+        <img src="${plan.image}" alt="${plan.name}" class="w-full h-full object-cover img-hover">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#141821] via-transparent to-transparent"></div>
+      </div>
+      
+      <div class="p-6 relative -mt-12">
+        <div class="w-14 h-14 mx-auto mb-4 bg-gradient-to-br from-spice-gold/20 to-spice-copper/20 rounded-2xl flex items-center justify-center text-3xl border border-spice-gold/30">
+          ${plan.icon}
+        </div>
+        <div class="text-center mb-4">
+          <h3 class="font-bricolage font-bold text-xl mb-1 text-white">${plan.name}</h3>
+          <p class="text-spice-copper text-sm font-semibold">${plan.nameEn}</p>
+        </div>
+        <div class="text-center mb-5">
+          <span class="font-bricolage font-bold text-4xl bg-gradient-to-r from-spice-gold to-spice-copper bg-clip-text text-transparent">${plan.price.toLocaleString()}</span>
+          <span class="text-gray-400 text-sm mr-1">دج</span>
+        </div>
+        <ul class="space-y-2 mb-6 text-sm text-right">
+          ${plan.features.map(f => `
+            <li class="flex items-center gap-2 text-gray-300">
+              <span class="text-spice-gold">✦</span>
+              <span>${f}</span>
+            </li>
+          `).join('')}
+        </ul>
+        <button onclick="openOrderModal('${plan.nameEn}', '${plan.name}', ${plan.price}, '${plan.icon}')" class="w-full py-3.5 rounded-full font-bold transition-all ${plan.featured ? 'bg-gradient-to-r from-spice-gold to-spice-copper text-white hover:shadow-lg hover:shadow-spice-gold/40' : 'bg-spice-gold/20 text-spice-gold hover:bg-spice-gold/30 border border-spice-gold/30'}">
+          اطلب الآن
+        </button>
+      </div>
+    </div>
+  `).join('');
+}
+
+// Create Stars
+function createStars(containerId, count) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+  
+  for (let i = 0; i < count; i++) {
+    const star = document.createElement('div');
+    star.className = 'star';
+    star.style.left = Math.random() * 100 + '%';
+    star.style.top = Math.random() * 100 + '%';
+    const size = Math.random() * 3 + 1;
+    star.style.width = size + 'px';
+    star.style.height = size + 'px';
+    star.style.setProperty('--duration', (Math.random() * 3 + 2) + 's');
+    star.style.animationDelay = Math.random() * 3 + 's';
+    container.appendChild(star);
+  }
+}
+
+// Scroll Reveal
+function setupScrollReveal() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+}
+
+// Counter Animation
+function setupCounters() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const counter = entry.target;
+        const target = parseInt(counter.dataset.target);
+        if (!target) return;
+        
+        const duration = 2000;
+        const start = performance.now();
+        
+        function update(currentTime) {
+          const elapsed = currentTime - start;
+          const progress = Math.min(elapsed / duration, 1);
+          const easeOut = 1 - Math.pow(1 - progress, 3);
+          const current = Math.floor(easeOut * target);
+          counter.textContent = current.toLocaleString();
+          
+          if (progress < 1) {
+            requestAnimationFrame(update);
+          }
+        }
+        
+        requestAnimationFrame(update);
+        observer.unobserve(counter);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('.counter').forEach(el => observer.observe(el));
+}
+
+// Modal Functions
+function openOrderModal(name, nameAr, price, icon) {
+  selectedProduct = { name, nameAr, price, icon };
+  quantity = 1;
+  
+  document.getElementById('modalIcon').textContent = icon;
+  document.getElementById('modalTitle').textContent = name;
+  document.getElementById('modalTitleAr').textContent = nameAr;
+  document.getElementById('modalPrice').textContent = price.toLocaleString() + ' دج';
+  document.getElementById('quantity').textContent = quantity;
+  document.getElementById('totalPrice').textContent = price.toLocaleString() + ' دج';
+  
+  document.getElementById('orderModal').classList.remove('hidden');
+  document.getElementById('orderModal').classList.add('flex');
+  document.getElementById('orderForm').reset();
+  
+  lucide.createIcons();
+}
+
+function closeModal() {
+  document.getElementById('orderModal').classList.add('hidden');
+  document.getElementById('orderModal').classList.remove('flex');
+}
+
+function updateQuantity(delta) {
+  quantity = Math.max(1, Math.min(10, quantity + delta));
+  document.getElementById('quantity').textContent = quantity;
+  document.getElementById('totalPrice').textContent = (selectedProduct.price * quantity).toLocaleString() + ' دج';
+}
+
+function submitOrder(e) {
+  e.preventDefault();
+  
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const state = document.getElementById('state').value;
+  const street = document.getElementById('street').value.trim();
+  const notes = document.getElementById('notes').value.trim();
+  
+  if (!name || !phone || !state || !street) {
+    alert('الرجاء ملء جميع الحقول المطلوبة');
+    return;
+  }
+  
+  const totalPrice = selectedProduct.price * quantity;
+  
+  const message = `🌙 *طلب جديد - Épices Aladdin*
+
+📦 *الباقة:* ${selectedProduct.nameAr}
+💰 *السعر:* ${selectedProduct.price.toLocaleString()} دج
+🔢 *الكمية:* ${quantity}
+💵 *المجموع:* ${totalPrice.toLocaleString()} دج
+
+👤 *الاسم:* ${name}
+📱 *الهاتف:* ${phone}
+📍 *الولاية:* ${state}
+🏠 *العنوان:* ${street}
+ ${notes ? `📝 *ملاحظات:* ${notes}` : ''}
+
+✨ رمضان كريم`;
+
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  window.open(whatsappUrl, '_blank');
+  closeModal();
+}
+
+// Keyboard Events
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
+</script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
